@@ -5,7 +5,7 @@ Purpose of the coding conventions is to make it easier to understand and maintai
 ### List of conventions
 
 * Indent using tabs
-* Use descriptive names, avoid abbreviations is possible
+* Use descriptive names, avoid abbreviations if possible
 * Keep placement of brackets and use of semicolons consistent within a file
 * Aim for 80 character line length
 * Comment key classes/functions to help people understand the overall structure
