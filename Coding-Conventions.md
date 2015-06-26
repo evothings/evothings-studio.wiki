@@ -15,7 +15,7 @@ Purpose of the coding conventions is to make it easier to understand and maintai
 Here are some conventions that have been used by the JavaScript code in the "hyper" folder in the evothings-studio repo:
 
 * Lines do not end with a semicolon (to reduce "line noise"), which is also common in Lua
-* Variables that refer to modules are in CAPS to make it clear that they are modules
+* Variables that refer to modules are in CAPS to make it clear that they are modules and not local variables
 * Variables global within a module are prefix with "m"
 
 ### JavaScript Gotchas
