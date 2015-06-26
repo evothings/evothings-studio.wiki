@@ -1,6 +1,6 @@
 ### Purpose
 
-Purpose of the coning conventions is to make it easier to understand and maintain the code.
+Purpose of the coding conventions is to make it easier to understand and maintain the code.
 
 ### List of conventions
 
