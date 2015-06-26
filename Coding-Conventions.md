@@ -9,6 +9,7 @@ Purpose of the coding conventions is to make it easier to understand and maintai
 * Keep placement of brackets and use of semicolons consistent within a file
 * Aim for 80 character line length
 * Comment key classes/functions to help people understand the overall structure
+* Comment particularly complex lines or sections of code to help future maintainers (including yourself)
 
 ### Additional conventions
 
