@@ -2,7 +2,7 @@
 
 ### Notes in English (translated using Google translate :)
 
-Ok, now the mega-Mergen made by Electron to evothings / evothings studio master. This means that we now use:
+Ok, now the mega-merge for Electron is pushed to evothings/evothings-studio/master. This means that we now use:
 
 * Electron:
         https://github.com/electron/electron
@@ -35,11 +35,11 @@ In the application:
 
 * PostMessage / receiveMessage are no more. Now ipcMain / ipcRenderer (search and you will see, it is pretty straightforward).
 
-* Now called javascript window "JavaScript Console" or just "Console". Viewer window called "Viewer" or "Viewer Explorer." The main screen is called "Workbench". The whole product is called "Evothings Studio".
+* Now the javascript window is called "JavaScript Console" or just "Console". Viewer window is called "Viewer" or "Viewer Explorer." The main screen is called "Workbench". The whole product is called "Evothings Studio".
 
-* In some places you see MAIN is a handle on the "main" glob sandal I create in main.js. Through it you can get different things from main.js which is thus Electrons "main process" that creates Browser Windows. It is thus main.js creating Workbench, Console and Viewer (our three windows).
+* In some places you see MAIN is a handle on the "main" global I create in main.js. Through it you can get different things from main.js which is thus Electrons "main process" that creates Browser Windows. It is thus main.js creating Workbench, Console and Viewer (our three windows).
 
-* EVENTS has been encoded on a lot so that the publish / subscribe done via main.js etc and thus plays "between all the windows." This was a bit knixigt but I think it works, but not quite sure of all the details.
+* EVENTS has been completely rewritten so that the publish / subscribe is now done via main.js etc and thus plays "between all the windows." This was a bit "knixigt" but I think it works, but not quite sure of all the details.
 
 ### Notes in Swedish
 
